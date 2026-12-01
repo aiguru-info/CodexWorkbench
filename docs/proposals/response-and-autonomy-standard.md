@@ -26,11 +26,11 @@ authority/goals **out of chat into an instruction channel that re-injects fresh 
 start-of-session hook that re-reads a small authority file; plus durable memory). Re-injected text enters
 un-summarized. Periodically re-ground against the original spec, not the summary.
 
-## 3. Answer-first (BLUF) response format
+## 3. Answer-first response format
 
 Lead with the answer/decision in the first line (inverted pyramid); outline first, expand on demand; short
 lines; bold the load-bearing word; status icons as left-margin anchors; no walls of text (a buried answer is
-the same failure as stopping). For **status / blocker / next-priority** questions, a fixed block: **BLUF ·
+the same failure as stopping). For **status / blocker / next-priority** questions, a fixed block: **Bottom line ·
 Status · Blocker · Next · Need-from-you.** Terminal renders bold/tables/emoji but **not** ANSI color/blink —
 color/flash/collapsible belong in a status line or a generated HTML view.
 
@@ -63,5 +63,5 @@ requested.)
 ## Done-when
 
 - The project's sessions proceed by default with the hard stop-list intact, carry standing instructions
-  across compaction, lead with BLUF, run the ACK footer + timed re-check, and keep stated preferences in an
+  across compaction, lead with Bottom line, run the ACK footer + timed re-check, and keep stated preferences in an
   active, fully-enumerated registry. Covered by isolated tests (no real inference/service calls).
